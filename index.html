@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="kk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UIUX_Project_Тамақ_Жеткізу</title>
+    <style>
+        /* Low-fidelity Wireframe Style - Тек қаңқасы */
+        body {
+            font-family: 'Helvetica', Arial, sans-serif;
+            background-color: #ffffff;
+            color: #000;
+            line-height: 1.6;
+            margin: 20px;
+        }
+
+        .canvas {
+            border: 2px solid #333;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 30px;
+            background-color: #fafafa;
+        }
+
+        .page-header {
+            border-bottom: 3px double #000;
+            margin-bottom: 30px;
+        }
+
+        .frame {
+            border: 1px solid #000;
+            background: #fff;
+            padding: 20px;
+            margin-bottom: 30px;
+            position: relative;
+        }
+
+        .frame::before {
+            content: "Frame";
+            position: absolute;
+            top: -10px;
+            left: 10px;
+            background: #000;
+            color: #fff;
+            font-size: 10px;
+            padding: 2px 5px;
+        }
+
+        h2 {
+            margin-top: 0;
+            text-decoration: underline;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        /* Persona Layout */
+        .persona-container {
+            display: flex;
+            gap: 20px;
+            align-items: flex-start;
+        }
+
+        .avatar-placeholder {
+            width: 120px;
+            height: 120px;
+            border: 2px dashed #999;
+            display: flex;
+            align-items: center;
+            text-align: center;
+            font-size: 12px;
+            color: #999;
+        }
+
+        /* User Flow Horizontal Blocks */
+        .flow-wrapper {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            align-items: center;
+            margin-top: 20px;
+        }
+
+        .step {
+            border: 1.5px solid #000;
+            padding: 10px;
+            background: #eee;
+            min-width: 120px;
+            text-align: center;
+            font-size: 13px;
+            font-weight: bold;
+        }
+
+        .arrow {
+            font-size: 20px;
+        }
+
+        .label {
+            font-weight: bold;
+            display: block;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="canvas">
+        <div class="page-header">
+            <h1>Page Name: 01_Жоба_басталуы</h1>
+            <p>Жоба авторы: [Сенің Тегің] | Тобы: [Тобың]</p>
+        </div>
+
+        <div class="frame">
+            <h2>1. Жоба сипаттамасы</h2>
+            <p><span class="label">Жоба атауы:</span> "QuickBite" — Тамақ жеткізу мобильді қосымшасы.</p>
+            <p><span class="label">Мәселе:</span> Пайдаланушылардың тамақ таңдауға уақыты аз және қолжетімді бағадағы үй
+                тамағын тез тапқысы келеді.</p>
+            <p><span class="label">Мақсатты аудитория:</span> 20-35 жас аралығындағы кеңсе қызметкерлері мен студенттер.
+            </p>
+            <p><span class="label">Пайдаланушының мақсаты:</span> 3 минут ішінде тамаққа тапсырыс беріп, оның келу
+                уақытын бақылау.</p>
+        </div>
+
+        <div class="frame">
+            <h2>2. Пайдаланушы персонасы</h2>
+            <div class="persona-container">
+                <div class="avatar-placeholder">User Portrait<br>(Placeholder)</div>
+                <div>
+                    <h3>Аты: Марат, 26 жас</h3>
+                    <p><strong>Рөлі:</strong> IT-компаниядағы кіші маман (Junior Developer).</p>
+                    <p><strong>Мақсаттары:</strong>
+                    <ul>
+                        <li>Түскі үзілісте тамақты тез әрі арзан жеткізу.</li>
+                        <li>Таңдалған тағамның құрамын (калориясын) көру.</li>
+                    </ul>
+                    </p>
+                    <p><strong>Қиындықтары:</strong>
+                    <ul>
+                        <li>Тамақтың кешігуіне байланысты жұмысқа кешігу.</li>
+                        <li>Қосымшалардағы тым күрделі төлем жүйесі.</li>
+                    </ul>
+                    </p>
+                    <p><strong>Құрылғы:</strong> Мобильді қосымша (Android).</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="frame">
+            <h2>3. Пайдаланушы сценарийі (User Flow)</h2>
+            <p><i>Негізгі сценарий: Түскі асқа тапсырыс беру және төлеу.</i></p>
+
+            <div class="flow-wrapper">
+                <div class="step">Қосымшаны ашу</div>
+                <div class="arrow">→</div>
+                <div class="step">Мейрамханалар тізімі</div>
+                <div class="arrow">→</div>
+                <div class="step">Тағамды таңдау</div>
+                <div class="arrow">→</div>
+                <div class="step">Себетке (Cart) қосу</div>
+                <div class="arrow">→</div>
+                <div class="step">Мекенжайды енгізу</div>
+                <div class="arrow">→</div>
+                <div class="step">Төлем жасау (Apple/Google Pay)</div>
+                <div class="arrow">→</div>
+                <div class="step">Тапсырыс расталды</div>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>
